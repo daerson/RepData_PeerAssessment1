@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "intervals-icu": {
+      "command": "uvx",
+      "args": ["intervals-icu-mcp"],
+      "env": {
+        "INTERVALS_ICU_API_KEY": "YOUR_API_KEY_HERE",
+        "INTERVALS_ICU_ATHLETE_ID": "YOUR_ATHLETE_ID_HERE"
+      }
+    }
+  }
+}
