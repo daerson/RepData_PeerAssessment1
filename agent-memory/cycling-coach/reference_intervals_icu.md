@@ -3,10 +3,10 @@
 _Not yet populated. Credentials required before MCP access is active._
 
 ## Athlete ID
-- intervals.icu athlete ID: (stored in env / settings — do not hardcode here)
+- intervals.icu athlete ID: i411727
 
 ## API Key
-- Stored in: `.claude/settings.json` MCP env vars (never commit here)
+- Stored in: `.claude/settings.json` MCP env vars
 
 ## MCP Server
 - Package: mrgeorgegray/intervals-icu-mcp

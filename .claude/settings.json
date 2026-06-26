@@ -4,8 +4,8 @@
       "command": "uvx",
       "args": ["intervals-icu-mcp"],
       "env": {
-        "INTERVALS_ICU_API_KEY": "YOUR_API_KEY_HERE",
-        "INTERVALS_ICU_ATHLETE_ID": "YOUR_ATHLETE_ID_HERE"
+        "INTERVALS_ICU_API_KEY": "3obj7z7gxbavxm62kaajzjyiz",
+        "INTERVALS_ICU_ATHLETE_ID": "i411727"
       }
     }
   }
